@@ -9,13 +9,18 @@
 </head>
 <body>
     <div class="container-fluid mt-5">
+
         <div class="container-fluid mt-5 text-center bg-dark bg-gradient py-5">
+
         <div row="row-md-2">
-            <h1 class="text-light">transferir</h1>
+            <h1 class="text-light">depositar</h1>
         <form>
-            <label for="monto" class="form-label text-light">busqueda</label>
-            <input type="text" id="busqueda" class="form-control" placeholder="busqueda">
-            <button class="btn btn-light mt-3" id="buscar">buscar</button>
+            <p id="balance" class="text-light">0</p>
+            <label for="amount"></label>
+            <input type="number" id="amount" placeholder="ingrese deposito">
+            <br/>
+            <button class="btn btn-light mt-3" id="depositBtn">depositar</button>
+            <button class="btn btn-light mt-3" id="withdrawBtn">retirar</button>
             <a href="home_cuenta.html" class="btn btn-dark mt-3" id="home">home</a>
         </form>
         </div>
@@ -38,6 +43,7 @@
         </div>
         </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
